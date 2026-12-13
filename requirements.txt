@@ -1,4 +1,4 @@
-Django==5.2.17
+Django==5.2.20
 djangorestframework
 drf-yasg
 numpy
